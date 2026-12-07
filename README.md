@@ -1,55 +1,44 @@
 # Phitron Projects
 
-Jupyter Notebook assignments, midterm & final exam solutions, and datasets from [Phitron](https://phitron.io) coursework.
+A collection of practical machine-learning and deep-learning coursework completed alongside [Phitron](https://phitron.io) programs. The repository brings together Jupyter notebooks, exam and assignment work, and datasets used to explore core concepts through implementation.
 
-## Courses
+## What’s Included
 
-| Course | Folder | Contents |
-|---|---|---|
-| 🐍 AI Programming With Python | `01_AI_Programming_with_Python/` | 3 assignments, midterm, final exam |
-| 🤖 Machine Learning | `02_Machine_Learning/` | 3 assignments, final exam (solution & template) |
-| 🧠 Deep Learning | `03_Deep_Learning/` | Midterm (FashionMNIST), final exam (KMNIST) |
-| ⚡ Advanced Deep Learning | `04_Advanced_Deep_Learning/` | Midterm (CNNs & face dataset), final exam (RNNs/LSTMs) |
-
-## Structure
-
-```
-├── 01_AI_Programming_with_Python/
-│   ├── assignments/
-│   │   ├── assignment_01/   # Assignment_01.ipynb (Python basics & data structures)
-│   │   ├── assignment_02/   # Assignment_01, Assignment_02, app.ipynb
-│   │   └── assignment_03/   # index.ipynb
-│   ├── midterm/             # Midterm_Solutions.ipynb
-│   └── final_exam/          # Final_Exam.ipynb
-├── 02_Machine_Learning/
-│   ├── assignments/         # ML_Assignment_01–03 (Preprocessing, Regression, Classification)
-│   ├── data/                # diabetes.csv
-│   └── final_exam/          # ML_Final_Exam.ipynb (Solution), ML_Final_Exam_Question.ipynb
-├── 03_Deep_Learning/
-│   ├── midterm/             # Midterm_Exam.ipynb & FashionMNIST dataset
-│   └── final_exam/          # DL_Final_Exam.ipynb & KMNIST dataset
-├── 04_Advanced_Deep_Learning/
-│   ├── midterm/             # Advance_DL_Mid_Term_Exam.ipynb, face dataset, best_model.pth, plots
-│   └── final_exam/          # Advance_Deep_Learning_Final_Exam.ipynb (RNNs, LSTMs, GRUs)
-└── data/                    # Shared datasets + 50+ beginner CSVs
-```
+| Learning area | Project work |
+|---|---|
+| **AI Programming with Python** | Python fundamentals, data structures, and programming assignments |
+| **Machine Learning** | Data preprocessing, regression, classification, and applied model-building exercises |
+| **Deep Learning** | Neural-network experiments and image-classification work using FashionMNIST and KMNIST |
+| **Advanced Deep Learning** | CNN-based image classification and sequence-modeling exercises with RNNs, LSTMs, and GRUs |
 
 ## Datasets
 
-- `data/`: Includes `titanic_data_updated`, `adult_income`, `house_price_regression_dataset`, `masters_data_science_performance`, and a `beginner_datasets/` directory with 50+ CSVs (iris, diabetes, boston, heart, amazon, gold, and more).
-- `02_Machine_Learning/`: Contains `diabetes.csv` for ML final exam.
-- `03_Deep_Learning/`: Contains `FashionMNIST` in `midterm/data/` and `KMNIST` in `final_exam/data/`.
-- `04_Advanced_Deep_Learning/midterm/faces/`: Contains facial image training data and labels for age-group classification.
+The repository includes datasets used throughout the notebooks, including Titanic, adult-income, and house-price data, as well as a collection of beginner-friendly datasets covering topics such as health, finance, transportation, and classification. Some deep-learning exercises use FashionMNIST and KMNIST; an advanced-learning exercise includes face images and labels for age-group classification.
 
-## Requirements
+Keep each dataset in its existing location when running a notebook, since notebooks may refer to data using relative paths.
+
+## Tools and Libraries
+
+- Python and Jupyter Notebook
+- NumPy, pandas, Matplotlib, and Seaborn
+- scikit-learn
+- PyTorch and torchvision for relevant deep-learning notebooks
+
+Requirements vary by notebook. Install the libraries used by the notebook you plan to run; for a typical data-science workflow:
 
 ```bash
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+python -m pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 ```
 
-> Deep Learning and Advanced Deep Learning notebooks require `torch`, `torchvision`, and/or `tensorflow`.
+For notebooks that use PyTorch:
 
-## Usage
+```bash
+python -m pip install torch torchvision
+```
+
+## Getting Started
+
+Clone the repository and launch Jupyter:
 
 ```bash
 git clone https://github.com/abdurrahmanse/phitron-projects.git
@@ -57,9 +46,10 @@ cd phitron-projects
 jupyter notebook
 ```
 
-Keep dataset folders in their respective locations — notebooks rely on relative paths.
+Open a notebook and run its cells in order. Dataset availability and optional deep-learning dependencies depend on the notebook.
 
----
+## About
+
+This repository is a learning portfolio of coursework and hands-on experiments. It is intended for study and reference; results may vary with library versions, runtime environments, and dataset availability.
 
 **Author:** Abdur Rahman · [@abdurrahmanse](https://github.com/abdurrahmanse)
-
