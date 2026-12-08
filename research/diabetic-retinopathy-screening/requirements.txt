@@ -1,0 +1,9 @@
+# Shared notebook and image/tabular ML dependencies.
+ipykernel
+matplotlib
+numpy
+pandas
+Pillow
+scikit-learn
+torch
+torchvision
