@@ -10,12 +10,21 @@ A collection of practical machine-learning and deep-learning coursework complete
 | **Machine Learning** | Data preprocessing, regression, classification, and applied model-building exercises |
 | **Deep Learning** | Neural-network experiments and image-classification work using FashionMNIST and KMNIST |
 | **Advanced Deep Learning** | CNN-based image classification and sequence-modeling exercises with RNNs, LSTMs, and GRUs |
+| **AI/ML Research** | Project-focused, two-stage research proposals using image and tabular data |
+
+## Projects
+
+- [AI Programming with Python](./projects/ai-programming-with-python/)
+- [Machine Learning](./projects/machine-learning/)
+- [Deep Learning](./projects/deep-learning/)
+- [Advanced Deep Learning](./projects/advanced-deep-learning/)
+- [AI/ML Research Portfolio](./research/)
 
 ## Datasets
 
-The repository includes datasets used throughout the notebooks, including Titanic, adult-income, and house-price data, as well as a collection of beginner-friendly datasets covering topics such as health, finance, transportation, and classification. Some deep-learning exercises use FashionMNIST and KMNIST; an advanced-learning exercise includes face images and labels for age-group classification.
+Shared datasets are organized in [`datasets/shared/`](./datasets/shared/), with a collection of beginner-friendly datasets in [`datasets/beginner/`](./datasets/beginner/). Course-specific datasets remain alongside their projects. The collection covers topics such as Titanic, adult income, house prices, health, finance, transportation, and classification. Some deep-learning exercises use FashionMNIST and KMNIST; an advanced-learning exercise includes face images and labels for age-group classification.
 
-Keep each dataset in its existing location when running a notebook, since notebooks may refer to data using relative paths.
+Keep datasets in their current locations when running notebooks, since notebook code may use relative paths.
 
 ## Tools and Libraries
 
