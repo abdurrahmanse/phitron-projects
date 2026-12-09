@@ -61,4 +61,8 @@ Open a notebook and run its cells in order. Dataset availability and optional de
 
 This repository is a learning portfolio of coursework and hands-on experiments. It is intended for study and reference; results may vary with library versions, runtime environments, and dataset availability.
 
-**Author:** Abdur Rahman · [@abdurrahmanse](https://github.com/abdurrahmanse)
+## Contact
+
+- **Author:** Abdur Rahman
+- **GitHub:** [@abdurrahmanse](https://github.com/abdurrahmanse)
+- **Email:** [abdurrahmansoftw@gmail.com](mailto:abdurrahmansoftw@gmail.com)
