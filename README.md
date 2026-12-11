@@ -74,5 +74,5 @@ This repository is a learning portfolio of coursework and hands-on experiments. 
 ## Contact
 
 - **Author:** Abdur Rahman
-- **GitHub:** [@abdurrahmanse](https://github.com/abdurrahmanse)
+- **portfolio:** [www.abdurrahman](https://abdurrahmans.vercel.app)
 - **Email:** [abdurrahmansoftw@gmail.com](mailto:abdurrahmansoftw@gmail.com)
