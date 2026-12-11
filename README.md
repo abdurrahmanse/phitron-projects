@@ -18,7 +18,17 @@ A collection of practical machine-learning and deep-learning coursework complete
 - [Machine Learning](./projects/machine-learning/)
 - [Deep Learning](./projects/deep-learning/)
 - [Advanced Deep Learning](./projects/advanced-deep-learning/)
-- [AI/ML Research Portfolio](./research/)
+- [AI/ML Research Portfolio](./research/) — five proposal-stage, multimodal studies with staged evidence and publication scaffolds
+
+### Research portfolio at a glance
+
+| Project | Primary decision support | Stage |
+|---|---|---|
+| [Dengue vector-habitat risk mapping](./research/dengue-vector-habitat-risk-mapping/) | Prioritize follow-up mosquito-source inspection | Proposed |
+| [Diabetic retinopathy screening](./research/diabetic-retinopathy-screening/) | Support clinician-reviewed screening triage | Proposed |
+| [Flood inundation early warning](./research/flood-inundation-early-warning/) | Complement official flood preparedness signals | Proposed |
+| [Neuro-symbolic tuberculosis screening](./research/neuro-symbolic-tuberculosis-screening/) | Provide auditable screening support | Proposed |
+| [Rice crop disease detection](./research/rice-crop-disease-detection/) | Support earlier crop-health assessment | Proposed |
 
 ## Datasets
 

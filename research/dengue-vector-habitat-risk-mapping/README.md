@@ -6,6 +6,22 @@ Pair real-world photographs of potential mosquito-breeding sites with structured
 
 The intended contribution is to prioritize follow-up inspection and source reduction—not to infer disease transmission from an image. See the [study proposal](./docs/study-proposal.md), [primary-data collection protocol](./docs/protocols/primary-data-collection.md), [secondary-data source register](./data/metadata/secondary-source-register.csv), [notebook workflow](./notebooks/README.md), and [journal manuscript](./manuscripts/ieee-journal/manuscript.tex).
 
+## Research guardrails
+
+- Keep raw observations immutable and de-identify locations that could expose households.
+- Pair modalities only through a documented, verified sample key.
+- Use site or geography holdouts so nearby observations do not leak across partitions.
+- Report calibration and abstention behavior as well as ranking metrics.
+- Obtain ethics, local permission, and public-health review before primary collection.
+
+## Recommended workflow
+
+1. Register every secondary dataset and verify licensing.
+2. Complete `stage-1-secondary/01-data-audit.ipynb`.
+3. Freeze the analysis plan and success thresholds in the Stage 1 configuration.
+4. Collect only approved primary data and document source, consent, and quality.
+5. Run held-out evaluation once; record every deviation and no-result reason.
+
 ## Isolated environment
 
 This project uses its own `.venv` directory and [requirements.txt](./requirements.txt); do not reuse another project's environment or install its dependencies globally. From this directory, create and populate the environment with:

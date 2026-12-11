@@ -1,6 +1,18 @@
 # Bangladesh AI/ML Research Portfolio
 
-This workspace contains five proposed, multimodal research projects. Each pairs image data with tabular observations and follows the same two-stage research protocol. These are project proposals and scaffolds—not completed studies or validated systems.
+This workspace contains five proposal-stage, multimodal research projects. Each pairs image data with tabular observations and follows the same two-stage research protocol. These are research scaffolds, not completed studies or validated clinical, public-health, or operational systems.
+
+## Portfolio status
+
+| Project | Intended contribution | Stage 1 | Stage 2 | Reproducible evidence |
+|---|---|:---:|:---:|:---:|
+| [Dengue vector-habitat risk mapping](./dengue-vector-habitat-risk-mapping/) | Prioritize follow-up inspection | Planned | Planned | No training or test results |
+| [Diabetic retinopathy screening](./diabetic-retinopathy-screening/) | Support clinician-reviewed screening triage | Planned | Planned | No training or test results |
+| [Flood inundation early warning](./flood-inundation-early-warning/) | Complement official flood warnings | Planned | Planned | No training or test results |
+| [Neuro-symbolic tuberculosis screening](./neuro-symbolic-tuberculosis-screening/) | Provide auditable screening support | Planned | Planned | No training or test results |
+| [Rice crop disease detection](./rice-crop-disease-detection/) | Support earlier crop-health assessment | Planned | Planned | No training or test results |
+
+> **Evidence policy:** no project is complete until licensed source provenance, real paired data, frozen analysis settings, held-out evaluation, uncertainty, and domain review are documented.
 
 ## Project portfolio
 
