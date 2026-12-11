@@ -1,0 +1,3 @@
+# Tabular Data
+
+`raw-data.csv` preserves authorized gauge and contextual records. Reproducibly transformed data belongs in [`data/processed/primary/tabular/processed-data.csv`](../../../processed/primary/tabular/processed-data.csv). Candidate fields include rainfall, river level, elevation, land cover, and exposure estimates. Use `tile_event_id` to link a record to image patches and document all spatial-temporal joins.

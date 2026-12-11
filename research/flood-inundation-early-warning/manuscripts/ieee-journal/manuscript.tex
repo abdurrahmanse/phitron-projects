@@ -1,0 +1,159 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{url}
+
+\begin{document}
+
+\title{Multimodal Flood Inundation Assessment for Local Early Warning: A Two-Stage Study in Bangladesh}
+
+\author{Author Name%
+\thanks{Author Name is with the Department, Institution, City, Country (e-mail: author@example.com).}%
+}
+
+\maketitle
+
+% Manuscript status: study protocol / pre-results draft.
+% Replace all author prompts with verified study details before journal submission.
+\begin{abstract}
+Flood inundation assessment can support local preparedness, but image-based observations may be incomplete without temporal, hydrological, and geographic context. This manuscript outlines a two-stage study to evaluate whether flood-scene imagery can be usefully combined with rainfall, water-level, terrain, and exposure observations for local inundation assessment in Bangladesh. Stage 1 is planned as an exploratory analysis of licensed secondary imagery and compatible tabular data. Stage 2 is planned to collect paired primary observations under documented permissions and field-safety procedures. Image-only and tabular-only baselines will be compared with multimodal approaches using event- or region-held-out evaluation. Planned measures include inundation intersection-over-union, F1, precision-recall, false-alarm rate, calibration, and water-level error where reference measurements are available. No model has yet been trained or validated, and no empirical performance results are reported. The study is intended to assess technical feasibility and generalization; its outputs are not a substitute for official warnings or operational hydrological judgment.
+\end{abstract}
+
+\begin{IEEEkeywords}
+flood inundation, early warning, remote sensing, multimodal learning, Bangladesh, disaster preparedness
+\end{IEEEkeywords}
+
+\section{Introduction}
+Flooding can disrupt lives, infrastructure, agriculture, and essential services. Timely, spatially useful information about inundation may help communities and response organizations prepare, but observations can be sparse, delayed, or difficult to interpret across locations and events. Satellite and field imagery provide spatial evidence, while rainfall, water-level, terrain, and exposure records provide complementary temporal and contextual information.
+
+This study proposes to investigate whether these sources can be combined to improve local flood-inundation assessment. The intended contribution is an evaluation framework comparing image-only, tabular-only, and multimodal approaches under spatially or temporally separated testing. The work is motivated by local planning support; it does not aim to replace official forecasts, warnings, or decisions by hydrology and disaster-response professionals.
+
+\subsection{Problem Statement}
+Flood evidence is heterogeneous: imagery may capture visible water extent at a particular time, while gauges and rainfall records represent measurements at specific sites and intervals. Terrain and exposure layers describe additional spatial context. Differences in resolution, timing, coverage, and geographic reference can make direct fusion unreliable. The study will therefore assess both predictive performance and the effects of data alignment and geographic/event separation.
+
+\subsection{Research Questions}
+\begin{enumerate}
+    \item How do image-only and tabular-only baselines perform for the selected inundation-assessment task?
+    \item Does combining image and tabular observations improve performance over the unimodal baselines?
+    \item How does performance change when evaluation is held out by flood event or geographic region?
+    \item Where reference measurements permit, how accurately can the approach estimate water level, and how should uncertainty and false alarms be characterized?
+\end{enumerate}
+
+\subsection{Contributions}
+The planned contributions are:
+\begin{itemize}
+    \item a documented two-stage protocol for exploratory secondary-data analysis followed by locally collected primary data;
+    \item a controlled comparison of unimodal and multimodal baselines using leakage-aware event- or region-held-out evaluation; and
+    \item an assessment of generalization, calibration, and operational limitations relevant to local preparedness support.
+\end{itemize}
+These are intended contributions of the proposed study and should be revised to reflect the completed work.
+
+\section{Related Work}
+% Add a critical synthesis of peer-reviewed work. Cite primary sources and compare
+% problem definitions, data modalities, geographic scope, validation, and limitations.
+\subsection{Flood Inundation Mapping and Forecasting}
+% Summarize established mapping/forecasting approaches and distinguish them from
+% the local inundation-assessment task used in this study.
+\subsection{Earth Observation and Field Imagery}
+% Review satellite and field-imaging methods, including acquisition constraints,
+% spatial resolution, cloud/visibility limitations, and label-generation practice.
+\subsection{Hydrological and Geospatial Context}
+% Review the roles and limitations of rainfall, gauges, terrain, and exposure data.
+\subsection{Multimodal Learning and Generalization}
+% Compare fusion strategies and evaluation practices; explain the specific gap
+% addressed by the present study, supported by citations.
+
+\section{Study Design and Data}
+\subsection{Study Overview}
+The work is planned in two stages. Stage 1 uses licensed secondary imagery and compatible tabular observations for data auditing, exploratory analysis, and preliminary baseline development. Stage 2 collects paired primary observations after required permissions and safety planning are in place. The model-development choices and analysis plan will be finalized using Stage 1 only; Stage 2 held-out data will be reserved for final evaluation.
+
+\subsection{Study Area and Target Task}
+The proposed setting is Bangladesh. The precise study locations, observation period, flood-event definitions, spatial unit, and prediction or mapping target must be specified before analysis.
+
+\textit{Author input required: define the study area, event inclusion criteria, spatial resolution, forecast or assessment horizon, target labels, and intended unit of prediction. Explain why these choices are appropriate for the research questions.}
+
+\subsection{Secondary Data}
+Stage 1 may use licensed satellite imagery and compatible rainfall, gauge, terrain, and exposure records. Each source must be documented with its provider, version or access date, license, spatial and temporal coverage, resolution, label definition, and known limitations. Only records with defensible spatial-temporal alignment will be used in fusion experiments. An image dataset without compatible tabular observations may be used for clearly labeled image-only analysis or excluded from fusion.
+
+\textit{Author input required: identify the actual datasets and provide citations, access dates, licenses, sample counts, coverage, and inclusion/exclusion criteria. Do not list candidate datasets as though they were used.}
+
+\subsection{Primary Data Collection}
+Stage 2 is planned to collect flood-scene photographs and paired measurements or structured observations with trained partners, subject to local permissions and an approved safety plan. Fieldwork must not require entry into floodwater or otherwise expose participants or staff to avoidable risk. Records should be linked using non-identifying event or spatial-unit keys. The collection protocol, instruments, personnel training, and procedures for missing or uncertain observations must be reported.
+
+\textit{Author input required: report approvals, collection dates, sites, instruments, sampling plan, number of observations, consent/privacy procedures, and deviations from protocol. Include only procedures that were actually followed.}
+
+\subsection{Data Linkage and Inclusion Criteria}
+Image and tabular records will be paired only when their spatial and temporal relationship is supported by documented keys or a reproducible matching rule. The matching tolerance, coordinate reference system, time zone, handling of repeated observations, and criteria for excluding records should be defined before model evaluation. Missing or unmatched modalities will not be synthetically paired.
+
+\subsection{Ethics, Permissions, and Data Governance}
+The study will follow applicable institutional and local requirements for data access, fieldwork, privacy, and safety. The manuscript must state relevant review or exemption determinations, permissions, consent procedures where applicable, image handling and retention practices, and restrictions on data sharing. Sensitive locations or personal information should not be published unless authorized and necessary.
+
+\section{Methods}
+\subsection{Task Formulation}
+The primary task must be defined from the available labels. If the target is pixel- or region-level inundation, denote the reference mask by $Y$ and the predicted mask by $\hat{Y}$. If the task is event- or site-level classification, define the label set and decision threshold. Water-level estimation should be treated as a separate regression task and reported only where reliable paired reference measurements exist.
+
+\textit{Author input required: state the final task formulation, target variables, label-generation process, spatial unit, and prediction horizon. Do not combine distinct tasks under a single performance claim.}
+
+\subsection{Preprocessing and Quality Control}
+Preprocessing will be fitted or specified without access to the held-out test outcomes. The final report should describe image quality screening, georeferencing, coordinate transformations, temporal matching, missing-value handling, feature construction, normalization, and any resampling. All transformations must preserve the relationship between observations and labels. Random seeds and software/model versions should be recorded for reproducibility.
+
+\subsection{Baseline Models}
+The comparison will include an image-only baseline and a tabular-only baseline, selected according to data availability and the Stage 1 audit. Model architectures and hyperparameters should be justified with relevant literature and finalized before evaluation on the Stage 2 test set. Any pretrained encoders must be identified with their version, source, license, and pretraining context.
+
+\subsection{Multimodal Fusion}
+A multimodal model will combine image representations with the available aligned tabular features. The fusion mechanism (for example, feature-level or decision-level fusion), missing-modality behavior, and training procedure must be specified. Fusion will be compared against each unimodal baseline using the same data partitions and evaluation protocol.
+
+\textit{Author input required: name the implemented models and fusion strategy, and provide sufficient implementation detail to reproduce them. These are candidate design choices until actually implemented.}
+
+\subsection{Training and Model Selection}
+Training, validation, and test partitions will be separated by flood event or geographic region, as appropriate to the target task, to reduce leakage from correlated observations. Hyperparameter selection and threshold selection will use training/validation data only. The held-out test set will not be used for model selection, repeated tuning, or feature decisions.
+
+\subsection{Evaluation Metrics}
+For segmentation, report intersection-over-union (IoU) and F1 using explicitly stated averaging and threshold conventions. For classification, report precision-recall measures and false-alarm rate, with class prevalence and threshold selection described. For water-level regression, report an appropriate error measure only when reference measurements are available. Calibration and geographic/event-level performance should be assessed where sample size permits. Include uncertainty intervals and the method used to calculate them; resampling should respect event or geographic clustering.
+
+\subsection{Statistical and Reproducibility Procedures}
+Describe the number of independent events or regions, uncertainty estimation, model-selection procedure, software environment, and any pre-registered or frozen analysis plan. Avoid treating correlated image tiles or repeated measurements as independent samples. Report all planned comparisons or clearly identify exploratory analyses.
+
+\section{Results}
+% This project is currently a proposal/scaffold. Populate this section only after
+% the analysis has been run and checked; never replace missing results with estimates.
+\subsection{Data Audit and Cohort Description}
+\textit{Author input required: report the number of events, locations, images, paired observations, exclusions, missingness, class/label distribution, and coverage by time and geography.}
+
+\subsection{Primary Model Performance}
+\textit{Author input required: provide held-out performance for each baseline and fusion model, with defined metrics, thresholds, uncertainty intervals, and event/region split details.}
+
+\subsection{Generalization and Calibration}
+\textit{Author input required: report event- or region-held-out results, calibration findings, subgroup analyses justified by the data, and limitations due to sample size.}
+
+\subsection{Ablation and Error Analysis}
+\textit{Author input required: quantify the effect of modalities/components and analyze representative failure cases without disclosing sensitive location or personal information.}
+
+\section{Discussion}
+\subsection{Principal Findings}
+\textit{Author input required: summarize only the main results supported by the completed analyses and relate them directly to the research questions.}
+
+\subsection{Comparison With Prior Work}
+\textit{Author input required: compare findings with cited studies while accounting for differences in task, data, geography, labels, and evaluation design.}
+
+\subsection{Operational Implications}
+Any eventual use should be framed as decision support for planning and preparedness, subject to review by hydrology and disaster-response experts. Model estimates should be clearly distinguished from official alerts. Operational deployment would require further local validation, monitoring, and an accountable process for communicating uncertainty and correcting errors.
+
+\subsection{Limitations}
+Potential limitations include incomplete or misaligned observations, limited event or geographic coverage, uncertainty in inundation labels, sensor and image quality variation, and the risk that results do not generalize to unseen events or locations. The final manuscript should identify which limitations were observed in the actual data and distinguish them from anticipated limitations.
+
+\section{Conclusion}
+This manuscript defines a two-stage plan to evaluate image-only, tabular-only, and multimodal approaches for local flood-inundation assessment in Bangladesh. It emphasizes documented data linkage, event- or region-held-out evaluation, and clear separation between model estimates and official warnings. Because the project is currently at proposal stage, no empirical conclusions about model performance or operational benefit can be drawn. The conclusion must be rewritten after the study is completed to state the verified findings and their limits.
+
+\section*{Acknowledgment}
+\textit{Author input required: acknowledge contributors, data providers, institutional support, and funding as applicable. Obtain permission where required.}
+
+\section*{Data and Code Availability}
+\textit{Author input required: state whether data, code, and analysis materials are available; provide persistent links or explain access restrictions and the reason for them.}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

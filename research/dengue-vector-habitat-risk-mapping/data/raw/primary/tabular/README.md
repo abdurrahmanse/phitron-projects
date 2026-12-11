@@ -1,0 +1,3 @@
+# Tabular Data
+
+`raw-data.csv` preserves the immutable, authorized source table. Reproducibly transformed data belongs in [`data/processed/primary/tabular/processed-data.csv`](../../../processed/primary/tabular/processed-data.csv). Candidate fields include district-week case counts, weather, population, and geographic covariates. Link to imagery with `area_week_id`; record provenance and missingness without publishing small or identifying cells.

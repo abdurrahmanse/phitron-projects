@@ -4,7 +4,7 @@
 
 Pair chest X-rays with structured symptoms and approved clinical features, then combine learned evidence with an inspectable, clinician-reviewed reasoning layer. Stage 1 uses suitable licensed secondary paired data; Stage 2 collects real-world paired data under clinical and ethics oversight.
 
-The goal is auditable screening support, not autonomous diagnosis. See [proposal.md](./proposal.md), [the primary-data protocol](./data/primary/collection-protocol.md), and [the secondary-data register](./data/secondary/source-register.csv).
+The goal is auditable screening support, not autonomous diagnosis. See the [study proposal](./docs/study-proposal.md), [primary-data collection protocol](./docs/protocols/primary-data-collection.md), [secondary-data source register](./data/metadata/secondary-source-register.csv), [notebook workflow](./notebooks/README.md), and [journal manuscript](./manuscripts/ieee-journal/manuscript.tex).
 
 ## Isolated environment
 

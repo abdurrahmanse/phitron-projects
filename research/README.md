@@ -25,34 +25,47 @@ Use only genuinely linked image/tabular records; never fabricate missing modalit
 
 ```text
 project-name/
-├── README.md
-├── proposal.md
+├── README.md                    # Project overview and scope
+├── docs/
+│   ├── study-proposal.md
+│   └── protocols/
+│       └── primary-data-collection.md
 ├── .venv/                # Local, project-specific virtual environment; do not commit
 ├── requirements.txt      # Dependencies installed into this project's .venv
 ├── configs/
 │   ├── stage-1-secondary.yaml
 │   └── stage-2-primary.yaml
 ├── data/
-│   ├── primary/
-│   │   ├── images/
-│   │   └── tabular/
-│   └── secondary/
-│       ├── images/
-│       └── tabular/
-├── experiments/          # Separate logs for both stages
-├── notebooks/            # All project analysis and modeling notebooks
-│   ├── 01-secondary-data-audit.ipynb
-│   ├── 02-secondary-preliminary-analysis.ipynb
-│   ├── 03-primary-development.ipynb
-│   └── 04-primary-heldout-evaluation.ipynb
-├── presentations/        # Proposal, stage reviews, and final defense
-├── reports/              # IEEE journal manuscript and references
+│   ├── raw/
+│   │   ├── primary/{images,tabular}/
+│   │   └── secondary/{images,tabular}/
+│   ├── processed/{primary,secondary}/tabular/
+│   └── metadata/
+│       ├── manifests/
+│       └── secondary-source-register.csv
+├── experiments/
+│   ├── stage-1-secondary/experiment-log.csv
+│   └── stage-2-primary/experiment-log.csv
+├── notebooks/
+│   ├── stage-1-secondary/      # Audit and exploratory analysis
+│   └── stage-2-primary/        # Development and held-out evaluation
 ├── results/
-│   ├── stage-1-secondary/
-│   └── stage-2-primary/
+│   ├── stage-1-secondary/{figures,tables}/
+│   ├── stage-2-primary/{figures,tables}/
+│   └── cross-stage/
+├── manuscripts/
+│   └── ieee-journal/
+│       ├── manuscript.tex
+│       └── references.bib
+└── presentations/
+    ├── proposal/
+    ├── stage-reviews/
+    └── defense/
 ```
 
-All project work is organized in Jupyter notebooks; standalone `.py` source and test files are not part of this structure. Model-workflow notebooks include only the minimal shared package imports; no training logic or research results have been added.
+The folder names separate governance and protocols, source data, analysis, evidence, and publication deliverables. Keep authorized raw data immutable, store transformed data separately, and maintain source and image provenance in `data/metadata/`. Save stage-specific logs, notebooks, figures, and tables with the corresponding study stage. Keep journal manuscripts and their bibliography together under `manuscripts/`; create a journal-specific subfolder when a target journal is selected.
+
+All current project analysis and modeling work is organized in Jupyter notebooks; standalone `.py` source and test files are not part of this structure. Model-workflow notebooks include only the minimal shared package imports; no training logic or research results have been added.
 
 ## Isolated project environments
 
@@ -76,4 +89,4 @@ Open the individual project folder in VS Code and select its `.venv` Python inte
 
 ## Research and publication standards
 
-Keep raw and processed data distinct, maintain an image manifest and dataset-source register, and document transformations and random seeds. Split by participant, site, geography, or time as appropriate to prevent leakage. Keep identifiable or restricted data out of Git. Obtain data rights, consent, ethics approval, and domain-expert review before collecting or using sensitive data. Use the included IEEE conference-style manuscript scaffold and replace its placeholders with verified methods, results, citations, and author information before submission.
+Keep raw and processed data distinct, maintain an image manifest and dataset-source register, and document transformations and random seeds. Split by participant, site, geography, or time as appropriate to prevent leakage. Keep identifiable or restricted data out of Git. Obtain data rights, consent, ethics approval, and domain-expert review before collecting or using sensitive data. Use the included IEEE journal manuscript scaffold and replace its placeholders with verified methods, results, citations, and author information before submission.
