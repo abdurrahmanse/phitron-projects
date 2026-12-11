@@ -16,3 +16,19 @@ python3 -m venv .venv
 ```
 
 On Windows, use `py -m venv .venv` and `.venv\Scripts\python -m pip install -r requirements.txt`. In VS Code, select this project's `.venv` interpreter for its notebooks. The generated environment is ignored by Git.
+
+## Research guardrails
+
+- Use only authorized, de-identified, clinician-graded records.
+- Keep direct identifiers outside Git, notebooks, filenames, and derived exports.
+- Evaluate by patient or site and never use the held-out cohort for tuning.
+- Report sensitivity, specificity, calibration, subgroup performance, and uncertain cases.
+- Require ophthalmology and ethics review for scope, labels, and deployment claims.
+
+## Recommended workflow
+
+1. Register every secondary dataset and verify imaging and grading licenses.
+2. Complete `stage-1-secondary/01-data-audit.ipynb`.
+3. Freeze the analysis plan and success thresholds in the Stage 1 configuration.
+4. Collect or receive only approved primary data and document provenance.
+5. Run held-out evaluation once; record every deviation and no-result reason.

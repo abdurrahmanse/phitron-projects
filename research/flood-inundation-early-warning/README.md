@@ -16,3 +16,19 @@ python3 -m venv .venv
 ```
 
 On Windows, use `py -m venv .venv` and `.venv\Scripts\python -m pip install -r requirements.txt`. In VS Code, select this project's `.venv` interpreter for its notebooks. The generated environment is ignored by Git.
+
+## Research guardrails
+
+- Pair observations using explicit event, location, and time rules.
+- Hold out complete flood events or geographic regions, not individual tiles.
+- Report lead time, false alarms, missed events, and calibration by event.
+- Keep safety-critical deployment subordinate to official alerts and emergency guidance.
+- Define and version the CRS, time zone, aggregation, and missing-data policy.
+
+## Recommended workflow
+
+1. Register every secondary dataset and verify licensing and temporal coverage.
+2. Complete `stage-1-secondary/01-data-audit.ipynb`.
+3. Freeze the analysis plan and success thresholds in the Stage 1 configuration.
+4. Collect only authorized primary evidence and preserve event-level provenance.
+5. Run held-out evaluation once; record every deviation and no-result reason.

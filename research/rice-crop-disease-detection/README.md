@@ -16,3 +16,19 @@ python3 -m venv .venv
 ```
 
 On Windows, use `py -m venv .venv` and `.venv\Scripts\python -m pip install -r requirements.txt`. In VS Code, select this project's `.venv` interpreter for its notebooks. The generated environment is ignored by Git.
+
+## Research guardrails
+
+- Use only licensed images and explicitly linked agronomic observations.
+- Hold out farms or collection periods rather than random rows from the same farm.
+- Obtain agronomist review for labels and domain-specific exclusions.
+- Report macro-F1, per-class recall, calibration, robustness, and fusion benefit.
+- Never turn model output into pesticide or treatment instructions.
+
+## Recommended workflow
+
+1. Register every secondary dataset and verify image/label licensing.
+2. Complete `stage-1-secondary/01-data-audit.ipynb`.
+3. Freeze the analysis plan and success thresholds in the Stage 1 configuration.
+4. Collect only approved primary data and document field and label quality.
+5. Run held-out evaluation once; record every deviation and no-result reason.
