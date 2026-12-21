@@ -1,5 +1,9 @@
-# Image Data
+# Primary Image Data (Stage 2)
 
-Use authorized, time-stamped satellite or land-cover imagery covering the study districts. Store source, license, sensor, spatial resolution, temporal coverage, preprocessing, and quality/cloud-screening details in the project documentation. Keep large source imagery in approved storage rather than committing it to Git.
+Optional field verification photographs collected under `docs/protocols/primary-data-collection.md` to document environmental or habitat conditions for sampled areas.
 
-Pair each image with tabular records using `area_week_id` from the [primary image manifest](../../../metadata/manifests/primary-image-manifest.csv). Do not infer district-level health outcomes from imagery alone.
+- Do not photograph people, house numbers, private interiors, or identifiable property without permission.
+- Record `area_week_id`, date/time, area code (not household GPS), direction, device, permission status, and observer initials.
+- Use approved storage; do not commit high-volume images to Git.
+- Link images to tabular records through `area_week_id` (and `image_id` in the primary manifest, `data/metadata/manifests/primary-image-manifest.csv`).
+- Images supplement partner surveillance; they are not evidence of transmission.

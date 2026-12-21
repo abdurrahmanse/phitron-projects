@@ -6,7 +6,7 @@ This workspace contains five proposal-stage, multimodal research projects. Each 
 
 | Project | Intended contribution | Stage 1 | Stage 2 | Reproducible evidence |
 |---|---|:---:|:---:|:---:|
-| [Dengue vector-habitat risk mapping](./dengue-vector-habitat-risk-mapping/) | Prioritize follow-up inspection | Planned | Planned | No training or test results |
+| [Sylhet dengue risk mapping](./dengue-vector-habitat-risk-mapping/) | Prioritize vector-control planning in Sylhet | Planned | Planned | No training or test results |
 | [Diabetic retinopathy screening](./diabetic-retinopathy-screening/) | Support clinician-reviewed screening triage | Planned | Planned | No training or test results |
 | [Flood inundation early warning](./flood-inundation-early-warning/) | Complement official flood warnings | Planned | Planned | No training or test results |
 | [Neuro-symbolic tuberculosis screening](./neuro-symbolic-tuberculosis-screening/) | Provide auditable screening support | Planned | Planned | No training or test results |
@@ -18,7 +18,7 @@ This workspace contains five proposal-stage, multimodal research projects. Each 
 
 | Project | Image modality | Tabular modality | Research contribution |
 |---|---|---|---|
-| `dengue-vector-habitat-risk-mapping` | Field photographs of potential mosquito-breeding sites | Site inspections and environmental observations | Prioritize follow-up inspection and source reduction |
+| `dengue-vector-habitat-risk-mapping` | Satellite environmental imagery | Weekly dengue surveillance, weather, and geographic covariates | Prioritize vector-control and public-health resource allocation in Sylhet |
 | `diabetic-retinopathy-screening` | Retinal fundus photographs | Approved, de-identified screening and clinical features | Evaluate clinician-reviewed screening support |
 | `neuro-symbolic-tuberculosis-screening` | Chest X-rays | Symptoms, exposure history, and approved clinical features | Combine multimodal evidence with inspectable clinical rules |
 | `flood-inundation-early-warning` | Primary flood-scene photographs; secondary satellite imagery | Rainfall, water levels, terrain, and exposure | Support local flood assessment and preparedness |
