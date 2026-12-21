@@ -5,7 +5,7 @@ A collection of practical machine-learning and deep-learning coursework complete
 ## What’s Included
 
 | Learning area | Project work |
-|---|---|
+| --- | --- |
 | **AI Programming with Python** | Python fundamentals, data structures, and programming assignments |
 | **Machine Learning** | Data preprocessing, regression, classification, and applied model-building exercises |
 | **Deep Learning** | Neural-network experiments and image-classification work using FashionMNIST and KMNIST |
@@ -19,8 +19,6 @@ A collection of practical machine-learning and deep-learning coursework complete
 - [Deep Learning](./projects/deep-learning/)
 - [Advanced Deep Learning](./projects/advanced-deep-learning/)
 - [AI/ML Research Portfolio](./research/) — five proposal-stage, multimodal studies with staged evidence and publication scaffolds
-
-
 
 ## Datasets
 
@@ -39,12 +37,6 @@ Requirements vary by notebook. Install the libraries used by the notebook you pl
 
 ```bash
 python -m pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-```
-
-For notebooks that use PyTorch:
-
-```bash
-python -m pip install torch torchvision
 ```
 
 ## Getting Started
