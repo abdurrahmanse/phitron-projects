@@ -1,0 +1,8 @@
+Dataset: Derm7pt (1,011 cases)
+Status: NOT downloaded yet. The dataset owners require a form.
+
+1. Open https://derm.cs.sfu.ca/Download.html and click "the password request form".
+2. Fill in: official email, full name, position, institution, country, intended use.
+3. Read and accept the CC BY-NC-ND 4.0 license, then submit.
+4. The confirmation page shows the username and password. Save them.
+5. Download http://derm.cs.sfu.ca/restricted/release_v0.zip and put release_v0.zip in this folder (Main_Derm7pt).

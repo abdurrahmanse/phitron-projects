@@ -1,0 +1,8 @@
+Dataset: Osteoarthritis Initiative (OAI), 4,796 participants
+Status: NOT downloaded yet. Access must be requested.
+
+1. Open https://nda.nih.gov/oai/ and sign in with Login.gov.
+2. Create an NDA account and accept the OAI data access terms.
+3. Download only the baseline knee X-rays and the clinical data files. MRI is not needed.
+
+Backup (X-rays and severity grades): https://data.mendeley.com/datasets/56rmx5bjcr
