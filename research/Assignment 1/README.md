@@ -1,19 +1,37 @@
 # Assignment 1: Thesis Topic Shortlist (PHTB2G11)
 
-| Folder | What is inside | Status |
-|---|---|---|
-| START_HERE.md | How to open and use the three projects (Bangla) | Read first |
-| Copy of Assignment 1.docx | The assignment form | Filled in by the team |
-| Idea_1_Melanoma_Derm7pt | Neuro-symbolic melanoma detection from skin images and patient data | 13 papers, dataset and first notebook ready |
-| Idea_2_Pediatric_Appendicitis | Neuro-symbolic prediction of complicated appendicitis in children | 12 papers, dataset and first notebook ready |
-| Idea_3_Osteoporosis_LUMOS | Neuro-symbolic screening for osteoporosis from lumbar spine X-rays and patient data | 12 papers, dataset and first notebook ready; form text included |
-| 99_Archive | Files that are not in use | Not needed for the form |
+Three neuro-symbolic AI thesis ideas in medical diagnosis, each with a reading list and a data-check notebook.
 
-Location: external drive Fullstack, folder Phitron, Assignment 1
+## Ideas
 
-## Inside every idea
+| Idea | Task | Data | Papers |
+| --- | --- | --- | --- |
+| [1. Melanoma](./Idea_1_Melanoma_Derm7pt/) | Melanoma and seven skin signs from skin images and patient data | [Derm7pt](https://derm.cs.sfu.ca), 1,011 cases | [13](./Idea_1_Melanoma_Derm7pt/01_Papers/00_Reading_List.md) |
+| [2. Pediatric appendicitis](./Idea_2_Pediatric_Appendicitis/) | Complicated appendicitis in children from ultrasound and clinical data | [Regensburg](https://zenodo.org/records/7711412), 579 children | [12](./Idea_2_Pediatric_Appendicitis/01_Papers/00_Reading_List.md) |
+| [3. Osteoporosis](./Idea_3_Osteoporosis_LUMOS/) | Normal, osteopenia or osteoporosis from lumbar X-rays and patient data | [LUMOS](https://doi.org/10.5281/zenodo.18173664), 803 patients | [12](./Idea_3_Osteoporosis_LUMOS/01_Papers/00_Reading_List.md) |
 
-- 00_Project_Overview.md: what the project is about, and the plan (Bangla)
-- CLAUDE.md: goal, data facts and working rules for Claude
-- PROMPTS.md: nine prompts to use in order
-- 01_Papers: papers and a reading list. Pape
+## Contents
+
+- [Copy of Assignment 1.docx](./Copy%20of%20Assignment%201.docx): the submission form. Ideas 1 and 2 are filled in.
+- [Idea 3 form text](./Idea_3_Osteoporosis_LUMOS/00_Idea_3_Form_Text.md): still to be copied into the form.
+- `01_Papers/`: papers and reading list for each idea.
+- `03_Notebooks/`: the data-check notebook for each idea.
+- `99_Archive/`: earlier drafts and unused material.
+
+## Running the notebooks
+
+The datasets are not in this repository. Download each one from its source, follow its licence, and place it inside the idea's folder:
+
+| Idea | Expected location |
+| --- | --- |
+| 1 | `02_Dataset/Main_Derm7pt/release_v0/` |
+| 2 | `02_Dataset/app_data.xlsx` and `02_Dataset/US_Pictures/` |
+| 3 | `02_Dataset/lumos_clinical_data.xlsx` and `02_Dataset/lumos_x/` |
+
+Derm7pt needs a password request form; see the [download steps](./99_Archive/Derm7pt_HOW_TO_DOWNLOAD.txt).
+
+```bash
+python -m pip install pandas openpyxl matplotlib pillow pydicom jupyter
+```
+
+Open each notebook from its own `03_Notebooks/` folder, since the data paths are relative.

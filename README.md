@@ -19,6 +19,7 @@ A collection of practical machine-learning and deep-learning coursework complete
 - [Deep Learning](./projects/deep-learning/)
 - [Advanced Deep Learning](./projects/advanced-deep-learning/)
 - [AI/ML Research Portfolio](./research/) — five proposal-stage, multimodal studies with staged evidence and publication scaffolds
+- [Thesis Topic Shortlist](./research/Assignment%201/) — three neuro-symbolic medical-diagnosis ideas with reading lists and data-check notebooks
 
 ## Datasets
 
