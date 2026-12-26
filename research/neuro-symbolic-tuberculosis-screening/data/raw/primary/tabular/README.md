@@ -1,3 +1,0 @@
-# Tabular Data
-
-`raw-data.csv` preserves authorized source features. Reproducibly transformed data belongs in [`data/processed/primary/tabular/processed-data.csv`](../../../processed/primary/tabular/processed-data.csv). Candidate fields include coded symptoms, exposure history, and clinician-approved risk factors. Pair with chest X-rays using pseudonymous `sample_id`; keep clinical rules separately versioned and clinician-reviewed.

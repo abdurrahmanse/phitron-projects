@@ -1,1 +1,0 @@
-run_id,run_date,notebook,data_version,source_register_version,config_path,random_seed,split_unit,train_period,validation_period,test_period,modality,model,calibration,metrics_summary,status,notes
